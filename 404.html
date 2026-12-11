@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>MK4U</title>
+</head>
+<body>
+  <p style="padding:24px;font-family:system-ui,sans-serif">Opening the page…</p>
+  <script>
+    /* GitHub Pages serves this file for /expertise/. Send the visit back to
+       the app root with the hash route, so the page still opens. */
+    (function () {
+      var path = window.location.pathname;
+      var base = path.replace(/expertise\/?$/i, "");
+      var hash = /expertise\/?$/i.test(path) ? "#/expertise" : "";
+      if (!hash) base = path.replace(/[^/]*$/, "");
+      window.location.replace(base + hash);
+    })();
+  </script>
+</body>
+</html>

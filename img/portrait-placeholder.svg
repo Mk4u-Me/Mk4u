@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3eee4"/>
+      <stop offset="0.55" stop-color="#e9e2d5"/>
+      <stop offset="1" stop-color="#ddd6c8"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e7c74"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="900" fill="url(#bg)"/>
+  <rect width="720" height="900" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#14161a" stroke-opacity="0.1">
+    <path d="M0 240h720M0 660h720M240 0v900M480 0v900"/>
+  </g>
+
+  <circle cx="360" cy="380" r="168" fill="none" stroke="url(#ring)" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <circle cx="360" cy="380" r="128" fill="#ffffff" fill-opacity="0.5" stroke="#14161a" stroke-opacity="0.18"/>
+
+  <text x="360" y="392" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="86" fill="#14161a" fill-opacity="0.78">MK</text>
+
+  <text x="360" y="640" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="4" fill="#14161a" fill-opacity="0.55">ADD YOUR PORTRAIT</text>
+  <text x="360" y="672" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#14161a" fill-opacity="0.38">public/img/portrait.jpg</text>
+
+  <g stroke="#14161a" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M56 96V56h40M664 96V56h-40M56 804v40h40M664 804v40h-40"/>
+  </g>
+</svg>

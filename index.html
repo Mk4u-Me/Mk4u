@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- /expertise/ is a client route. When a host serves this file at that
+       path, a base tag keeps the relative asset URLs correct. -->
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      if (/\/expertise\/?$/.test(path)) {
+        var base = document.createElement("base");
+        base.href = path.replace(/expertise\/?$/, "");
+        document.head.appendChild(base);
+      }
+    })();
+  </script>
+
+  <title>Khondoker Mustakim — Independent Developer &amp; Creator | MK4U</title>
+  <meta name="description" content="Personal portfolio of Khondoker Mustakim (MK4U), an independent developer and creator. I build useful digital tools and software to make everyday technology simpler and more accessible.">
+  <meta name="author" content="Khondoker Mustakim">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mk4u-me.github.io/mk4u-portfolio/">
+  <meta name="theme-color" content="#faf7f1">
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./img/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MK4U">
+  <meta property="og:title" content="Khondoker Mustakim — Independent Developer &amp; Creator">
+  <meta property="og:description" content="I build useful digital tools and software to make everyday technology simpler and more accessible.">
+  <meta property="og:url" content="https://mk4u-me.github.io/mk4u-portfolio/">
+  <meta property="og:image" content="https://mk4u-me.github.io/mk4u-portfolio/img/portrait.jpg">
+  <meta property="og:image:alt" content="Portrait of Khondoker Mustakim (MK4U)">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://mk4u-me.github.io/mk4u-portfolio/img/portrait.jpg">
+  <meta name="twitter:title" content="Khondoker Mustakim — Independent Developer &amp; Creator">
+  <meta name="twitter:description" content="Independent developer and creator building useful digital tools.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Set the theme before the first paint, so there is no flash.
+       Order: an explicit ?theme= link, then the saved choice, then the system. -->
+  <script>
+    (function () {
+      var theme = null;
+      try {
+        var param = new URLSearchParams(window.location.search).get("theme");
+        if (param === "dark" || param === "light") theme = param;
+      } catch (error) {}
+      if (!theme) {
+        try {
+          theme = localStorage.getItem("mk4u-theme");
+        } catch (error) {}
+      }
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#080a0d" : "#faf7f1");
+    })();
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Khondoker Mustakim",
+      "alternateName": "MK4U",
+      "jobTitle": "Independent Developer & Creator",
+      "image": "https://mk4u-me.github.io/mk4u-portfolio/img/portrait.jpg",
+      "email": "mustakim4ume@gmail.com",
+      "telephone": "+8801720261423",
+      "url": "https://mk4u-me.github.io/mk4u-portfolio/",
+      "sameAs": ["https://github.com/Mk4u-Me", "https://t.me/mk4u71"]
+    }
+  </script>
+  <script type="module" crossorigin src="./assets/index-DTZkEb0S.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/motion-B8HM7m19.js">
+  <link rel="modulepreload" crossorigin href="./assets/three-CDrXI0J4.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-nYLYR7lr.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <noscript>
+    <p style="padding:24px;font-family:system-ui,sans-serif">
+      This portfolio needs JavaScript for its 3D scene and project list.
+      Please enable JavaScript, or view my work on
+      <a href="https://github.com/Mk4u-Me">GitHub</a>.
+    </p>
+  </noscript>
+</body>
+</html>
