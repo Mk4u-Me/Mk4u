@@ -73,6 +73,32 @@
     if (window.innerWidth >= 900) setOpen(false);
   });
 
+  /* Email me: Gmail compose in the browser on desktop. On Android, try the
+     Gmail app first, then fall back to the browser. */
+  var emailLinks = document.querySelectorAll("a.am-email-btn");
+  if (emailLinks.length && /Android/i.test(navigator.userAgent || "")) {
+    emailLinks.forEach(function (link) {
+      link.removeAttribute("target");
+      link.addEventListener("click", function (event) {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey) return;
+        event.preventDefault();
+        var to = link.getAttribute("data-email") || "";
+        var web = link.getAttribute("href");
+        var fallback = window.setTimeout(function () {
+          if (!document.hidden) window.location.href = web;
+        }, 1400);
+        document.addEventListener(
+          "visibilitychange",
+          function () {
+            if (document.hidden) window.clearTimeout(fallback);
+          },
+          { once: true }
+        );
+        window.location.href = "googlegmail://co?to=" + encodeURIComponent(to);
+      });
+    });
+  }
+
   /* Typewriter headline — same motion as the home page hero title:
      one character every 50ms after a 450ms delay, with a blinking gradient
      cursor that follows the last typed character and fades when done. */
