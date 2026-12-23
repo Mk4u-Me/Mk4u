@@ -73,6 +73,96 @@
     if (window.innerWidth >= 900) setOpen(false);
   });
 
+  /* Typewriter headline — same motion as the home page hero title:
+     one character every 50ms after a 450ms delay, with a blinking gradient
+     cursor that follows the last typed character and fades when done. */
+  var title = document.getElementById("about-me-title");
+  var reduceMotion =
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (title && !reduceMotion) {
+    var TYPE_DELAY = 450;
+    var TYPE_STEP = 50;
+    var titleLines = [
+      { cls: "am-name", segs: [{ text: "Khondoker" }] },
+      { cls: "am-name", segs: [{ text: "Mustakim", cls: "accent" }] }
+    ];
+    var total = 0;
+    var prepared = titleLines.map(function (line) {
+      var start = total;
+      var segs = line.segs.map(function (seg) {
+        var segStart = total;
+        total += seg.text.length;
+        return { text: seg.text, cls: seg.cls, start: segStart };
+      });
+      return { cls: line.cls, segs: segs, start: start };
+    });
+    var make = function (tag, cls) {
+      var el = document.createElement(tag);
+      if (cls) el.className = cls;
+      return el;
+    };
+    var wrap = make("span", "typed-wrap");
+    wrap.setAttribute("aria-hidden", "true");
+    var sizer = make("span", "typed-sizer");
+    var live = make("span", "typed-title typed-live");
+    var liveLines = [];
+    var segNodes = [];
+    prepared.forEach(function (line) {
+      var sLine = make("span", line.cls);
+      var lLine = make("span", line.cls);
+      line.segs.forEach(function (seg) {
+        var sSeg = make("span", seg.cls);
+        sSeg.textContent = seg.text;
+        sLine.appendChild(sSeg);
+        var lSeg = make("span", seg.cls);
+        var textNode = document.createTextNode("");
+        lSeg.appendChild(textNode);
+        lLine.appendChild(lSeg);
+        segNodes.push({ node: textNode, text: seg.text, start: seg.start });
+      });
+      sizer.appendChild(sLine);
+      live.appendChild(lLine);
+      liveLines.push(lLine);
+    });
+    var cursor = make("span", "typed-cursor");
+    cursor.appendChild(make("span", "typed-cursor-bar"));
+    wrap.appendChild(sizer);
+    wrap.appendChild(live);
+    var label = make("span", "visually-hidden");
+    label.textContent = "Khondoker Mustakim";
+    title.textContent = "";
+    title.appendChild(label);
+    title.appendChild(wrap);
+
+    var renderTitle = function (shown) {
+      segNodes.forEach(function (seg) {
+        var count = Math.max(0, Math.min(seg.text.length, shown - seg.start));
+        seg.node.data = seg.text.slice(0, count);
+      });
+      var done = shown >= total;
+      var cursorIndex = Math.max(0, Math.min(shown, total) - 1);
+      var lineIndex = 0;
+      prepared.forEach(function (line, index) {
+        if (cursorIndex >= line.start) lineIndex = index;
+      });
+      var host = liveLines[lineIndex];
+      if (cursor.parentNode !== host) host.appendChild(cursor);
+      cursor.className = "typed-cursor" + (done ? " is-done" : "");
+    };
+
+    renderTitle(0);
+    var shown = 0;
+    var tick = 0;
+    window.setTimeout(function () {
+      tick = window.setInterval(function () {
+        shown += 1;
+        renderTitle(shown);
+        if (shown >= total) window.clearInterval(tick);
+      }, TYPE_STEP);
+    }, TYPE_DELAY);
+  }
+
   /* Scroll reveal. */
   var items = document.querySelectorAll("[data-reveal]");
   if (!("IntersectionObserver" in window)) {

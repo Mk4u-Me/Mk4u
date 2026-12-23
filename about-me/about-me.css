@@ -67,6 +67,10 @@
   text-wrap: balance;
 }
 
+.am-title .am-name {
+  display: block;
+}
+
 .am-title .accent {
   background: linear-gradient(
     100deg,
