@@ -1,12 +1,5 @@
 /* "More about me" button in the About section.
    Added by assets/about-more.js on the live home page. */
-.about-links {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
 .about-more {
   display: inline-flex;
   align-items: center;
@@ -18,9 +11,15 @@
   font-size: 12px;
   font-weight: 600;
   letter-spacing: -0.005em;
+  line-height: 1.4;
   color: var(--ink);
   transition: transform 0.35s var(--ease-out), border-color 0.35s var(--ease),
     box-shadow 0.35s var(--ease), background-color 0.35s var(--ease);
+}
+
+.about-text .about-more {
+  margin-left: 8px;
+  vertical-align: middle;
 }
 
 .about-more:hover {
@@ -65,5 +64,9 @@
 @media (max-width: 720px) {
   .about-sig {
     align-self: flex-end;
+  }
+
+  .about-text .about-more {
+    margin-left: 0;
   }
 }
