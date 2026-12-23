@@ -42,6 +42,28 @@
   mount();
   document.addEventListener("DOMContentLoaded", mount);
 
+  /* Open the right section when the page loads with a section hash, for
+     example /#contact from the About me page. React renders the home
+     sections after load, so the browser's own jump runs too early. */
+  function jumpToHash() {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2 || hash.indexOf("#/") === 0) return;
+    var id = hash.slice(1);
+    var tries = 0;
+    function attempt() {
+      var target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ block: "start" });
+        return;
+      }
+      tries += 1;
+      if (tries < 120) window.requestAnimationFrame(attempt);
+    }
+    attempt();
+  }
+  jumpToHash();
+  window.addEventListener("hashchange", jumpToHash);
+
   var root = document.getElementById("root");
   if (root) {
     var scheduled = false;

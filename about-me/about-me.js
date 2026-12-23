@@ -73,23 +73,6 @@
     if (window.innerWidth >= 900) setOpen(false);
   });
 
-  /* Contact details toggle: show or hide the full contact list. */
-  var contactToggle = document.getElementById("amContactToggle");
-  var contactPanel = document.getElementById("am-contact-panel");
-  if (contactToggle && contactPanel) {
-    var toggleLabel = contactToggle.querySelector(".am-contact-toggle-label");
-    contactToggle.addEventListener("click", function () {
-      var open = contactPanel.hidden;
-      contactPanel.hidden = !open;
-      contactToggle.setAttribute("aria-expanded", open ? "true" : "false");
-      if (toggleLabel) {
-        toggleLabel.textContent = open
-          ? "Hide contact details"
-          : "All contact details";
-      }
-    });
-  }
-
   /* Typewriter headline — same motion as the home page hero title:
      one character every 50ms after a 450ms delay, with a blinking gradient
      cursor that follows the last typed character and fades when done. */
