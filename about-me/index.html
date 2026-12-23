@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>About Me — Khondoker Mustakim (MK4U)</title>
+  <meta name="description" content="About Khondoker Mustakim (MK4U) — developer and creator from Dhaka. Profile, education, training, skills, languages and interests.">
+  <meta name="author" content="Khondoker Mustakim">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://mk4u-me.github.io/Mk4u/about-me/">
+  <meta name="theme-color" content="#faf7f1">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../img/favicon.svg">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="MK4U">
+  <meta property="og:title" content="About Me — Khondoker Mustakim (MK4U)">
+  <meta property="og:description" content="Developer and creator from Dhaka who builds free, useful tools for everyday people.">
+  <meta property="og:url" content="https://mk4u-me.github.io/Mk4u/about-me/">
+  <meta property="og:image" content="https://mk4u-me.github.io/Mk4u/img/portrait.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Set the theme before the first paint, so there is no flash.
+       Order: an explicit ?theme= link, then the saved choice, then the system. -->
+  <script>
+    (function () {
+      var theme = null;
+      try {
+        var param = new URLSearchParams(window.location.search).get("theme");
+        if (param === "dark" || param === "light") theme = param;
+      } catch (error) {}
+      if (!theme) {
+        try {
+          theme = localStorage.getItem("mk4u-theme");
+        } catch (error) {}
+      }
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#080a0d" : "#faf7f1");
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../assets/index-Bu-DrNIL.css">
+  <link rel="stylesheet" href="./about-me.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="MK4U — home">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span class="brand-name">MK4U</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../#home">Home</a></li>
+          <li><a class="nav-link" href="../#about" aria-current="true">About</a></li>
+          <li><a class="nav-link" href="../#projects">Projects</a></li>
+          <li><a class="nav-link" href="../#contact">Contact</a></li>
+          <li><a class="nav-link" href="../expertise/">Expertise</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Dark mode">
+          <span class="theme-track" aria-hidden="true">
+            <svg class="theme-icon sun" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2.6v2.1M12 19.3v2.1M4.3 4.3l1.5 1.5M18.2 18.2l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.3 19.7l1.5-1.5M18.2 5.8l1.5-1.5" />
+            </svg>
+            <svg class="theme-icon moon" viewBox="0 0 24 24">
+              <path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7z" />
+            </svg>
+            <span class="theme-knob"></span>
+          </span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <ul class="mobile-nav-list">
+      <li><a class="mobile-link" href="../#home"><span class="mobile-index">01</span>Home</a></li>
+      <li><a class="mobile-link is-active" href="../#about"><span class="mobile-index">02</span>About</a></li>
+      <li><a class="mobile-link" href="../#projects"><span class="mobile-index">03</span>Projects</a></li>
+      <li><a class="mobile-link" href="../#contact"><span class="mobile-index">04</span>Contact</a></li>
+      <li><a class="mobile-link" href="../expertise/"><span class="mobile-index">05</span>Expertise</a></li>
+    </ul>
+    <p class="mobile-note">Khondoker Mustakim — Independent Developer &amp; Creator</p>
+  </nav>
+
+  <main id="main">
+    <div class="am-page">
+      <section class="am-hero" aria-labelledby="about-me-title">
+        <span class="am-hero-grid" aria-hidden="true"></span>
+        <div class="wrap am-hero-inner">
+          <div class="am-hero-copy">
+            <p class="hero-eyebrow am-eyebrow" data-reveal>
+              <span class="status-dot" aria-hidden="true"></span>
+              About me
+            </p>
+
+            <h1 class="am-title" id="about-me-title">
+              Khondoker <span class="accent">Mustakim</span>
+            </h1>
+
+            <p class="am-lede" data-reveal style="--reveal-delay: 0.1s">
+              A developer and creator from Dhaka who builds free, useful tools for everyday people — with a strong work ethic, a clear plan and a passion for continuous learning.
+            </p>
+
+            <div class="am-actions" data-reveal style="--reveal-delay: 0.18s">
+              <a class="btn btn-primary" href="mailto:mustakim4ume@gmail.com">
+                Email me
+                <span class="btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="m3.6 6.6 8.4 6.2 8.4-6.2" />
+                  </svg>
+                </span>
+              </a>
+              <a class="btn btn-ghost" href="../#about">
+                Back to about
+                <span class="btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="am-card" data-reveal style="--reveal-delay: 0.16s">
+            <figure class="am-portrait">
+              <img src="../img/portrait-glass.webp" alt="Khondoker Mustakim (MK4U)">
+            </figure>
+            <div class="am-card-body">
+              <span class="am-card-eyebrow">Profile</span>
+              <strong class="am-card-name">Khondoker Mustakim</strong>
+              <span class="am-card-role">Independent Developer &amp; Creator</span>
+              <dl class="am-card-meta">
+                <div><dt>Based in</dt><dd>Mirpur, Dhaka</dd></div>
+                <div><dt>Born</dt><dd>10 May 2001</dd></div>
+                <div><dt>Nationality</dt><dd>Bangladeshi</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="am-profile" aria-labelledby="am-profile-title">
+        <div class="wrap section-inner">
+          <div class="xp-aside">
+            <p class="section-label xp-label">
+              <span class="num">01</span>
+              <span class="rule" aria-hidden="true"></span>
+              <span class="xp-label-text">Profile</span>
+            </p>
+          </div>
+          <div class="section-content">
+            <h2 class="section-title" id="am-profile-title" data-reveal>Work ethic &amp; objective</h2>
+            <p class="section-note" data-reveal style="--reveal-delay: 0.06s">
+              To secure a challenging position in a reputable organization where I can use my skills and knowledge for the growth of the company, while also advancing my professional career. I am dedicated and results-oriented, with a strong work ethic and a passion for continuous learning and development.
+            </p>
+            <ul class="am-traits">
+              <li class="am-trait" data-reveal style="--reveal-delay: 0.1s">
+                <span class="am-trait-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3.5 5 6v5.5c0 4.2 2.9 7.4 7 9 4.1-1.6 7-4.8 7-9V6z" />
+                    <path d="m9 12 2.2 2.2L15.4 10" />
+                  </svg>
+                </span>
+                Energetic, hardworking and goal oriented
+              </li>
+              <li class="am-trait" data-reveal style="--reveal-delay: 0.15s">
+                <span class="am-trait-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3.5 5 6v5.5c0 4.2 2.9 7.4 7 9 4.1-1.6 7-4.8 7-9V6z" />
+                    <path d="m9 12 2.2 2.2L15.4 10" />
+                  </svg>
+                </span>
+                Works well under pressure
+              </li>
+              <li class="am-trait" data-reveal style="--reveal-delay: 0.2s">
+                <span class="am-trait-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3.5 5 6v5.5c0 4.2 2.9 7.4 7 9 4.1-1.6 7-4.8 7-9V6z" />
+                    <path d="m9 12 2.2 2.2L15.4 10" />
+                  </svg>
+                </span>
+                Plans to start, organize, lead and control
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="am-education" aria-labelledby="am-education-title">
+        <div class="wrap section-inner">
+          <div class="xp-aside">
+            <p class="section-label xp-label">
+              <span class="num">02</span>
+              <span class="rule" aria-hidden="true"></span>
+              <span class="xp-label-text">Education</span>
+            </p>
+          </div>
+          <div class="section-content">
+            <h2 class="section-title" id="am-education-title" data-reveal>Education</h2>
+            <p class="section-note" data-reveal style="--reveal-delay: 0.06s">Academic background and results.</p>
+            <ol class="am-list">
+              <li class="am-item" data-reveal>
+                <span class="am-item-index" aria-hidden="true">01</span>
+                <div class="am-item-body">
+                  <span class="am-item-year">Running</span>
+                  <h3 class="am-item-title">Bachelor of Arts Administration</h3>
+                  <p class="am-item-org">University of Dhaka (affiliated seven college)</p>
+                  <p class="am-item-meta">Major: History · 4th year running</p>
+                </div>
+                <span class="am-item-result">CGPA 3.00 / 4.00</span>
+              </li>
+              <li class="am-item" data-reveal style="--reveal-delay: 0.06s">
+                <span class="am-item-index" aria-hidden="true">02</span>
+                <div class="am-item-body">
+                  <span class="am-item-year">2019</span>
+                  <h3 class="am-item-title">Higher Secondary School Certificate</h3>
+                  <p class="am-item-org">Dr. Abul Hossain Degree College, Rajbari</p>
+                  <p class="am-item-meta">Humanities · Dhaka Board</p>
+                </div>
+                <span class="am-item-result">GPA 4.17 / 5.00</span>
+              </li>
+              <li class="am-item" data-reveal style="--reveal-delay: 0.12s">
+                <span class="am-item-index" aria-hidden="true">03</span>
+                <div class="am-item-body">
+                  <span class="am-item-year">2017</span>
+                  <h3 class="am-item-title">Secondary School Certificate</h3>
+                  <p class="am-item-org">Sabdalpur Union Secondary School, Magura</p>
+                  <p class="am-item-meta">Humanities · Jessore Board</p>
+                </div>
+                <span class="am-item-result">GPA 4.00 / 5.00</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="am-training" aria-labelledby="am-training-title">
+        <div class="wrap section-inner">
+          <div class="xp-aside">
+            <p class="section-label xp-label">
+              <span class="num">03</span>
+              <span class="rule" aria-hidden="true"></span>
+              <span class="xp-label-text">Training</span>
+            </p>
+          </div>
+          <div class="section-content">
+            <h2 class="section-title" id="am-training-title" data-reveal>Training &amp; certifications</h2>
+            <p class="section-note" data-reveal style="--reveal-delay: 0.06s">Professional courses and certificates.</p>
+            <ol class="am-list">
+              <li class="am-item" data-reveal>
+                <span class="am-item-index" aria-hidden="true">01</span>
+                <div class="am-item-body">
+                  <span class="am-item-year">2024</span>
+                  <h3 class="am-item-title">Digital Marketing</h3>
+                  <p class="am-item-org">e-Learning &amp; Earning Ltd, Rajbari</p>
+                </div>
+              </li>
+              <li class="am-item" data-reveal style="--reveal-delay: 0.06s">
+                <span class="am-item-index" aria-hidden="true">02</span>
+                <div class="am-item-body">
+                  <span class="am-item-year">2021</span>
+                  <h3 class="am-item-title">Graphics Design and Multimedia Programming (081)</h3>
+                  <p class="am-item-org">Bangladesh Technical Education Board, Dhaka</p>
+                </div>
+              </li>
+              <li class="am-item" data-reveal style="--reveal-delay: 0.12s">
+                <span class="am-item-index" aria-hidden="true">03</span>
+                <div class="am-item-body">
+                  <span class="am-item-year">2018</span>
+                  <h3 class="am-item-title">Computer Operation</h3>
+                  <p class="am-item-org">Technical Training Center, Rajbari</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="am-skills" aria-labelledby="am-skills-title">
+        <div class="wrap section-inner">
+          <div class="xp-aside">
+            <p class="section-label xp-label">
+              <span class="num">04</span>
+              <span class="rule" aria-hidden="true"></span>
+              <span class="xp-label-text">Capabilities</span>
+            </p>
+          </div>
+          <div class="section-content">
+            <h2 class="section-title" id="am-skills-title" data-reveal>Skills &amp; languages</h2>
+            <p class="section-note" data-reveal style="--reveal-delay: 0.06s">Computer skills and language proficiency.</p>
+            <div class="am-panels">
+              <div class="am-panel" data-reveal style="--reveal-delay: 0.08s">
+                <h3 class="am-panel-title">Computer &amp; digital skills</h3>
+                <ul class="am-tags">
+                  <li class="am-tag">MS Word</li>
+                  <li class="am-tag">MS Excel</li>
+                  <li class="am-tag">MS PowerPoint</li>
+                  <li class="am-tag">Internet &amp; Email</li>
+                  <li class="am-tag">WordPress</li>
+                  <li class="am-tag">SEO</li>
+                  <li class="am-tag">Keyword Research</li>
+                  <li class="am-tag">Adobe Photoshop</li>
+                </ul>
+              </div>
+              <div class="am-panel" data-reveal style="--reveal-delay: 0.14s">
+                <h3 class="am-panel-title">Language proficiency</h3>
+                <ul class="am-langs">
+                  <li class="am-lang">
+                    <span class="am-lang-name">Bengali</span>
+                    <span class="am-lang-level">Mother tongue</span>
+                  </li>
+                  <li class="am-lang">
+                    <span class="am-lang-name">English</span>
+                    <span class="am-lang-level">Good speaking, writing, reading and listening</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="am-beyond" aria-labelledby="am-beyond-title">
+        <div class="wrap section-inner">
+          <div class="xp-aside">
+            <p class="section-label xp-label">
+              <span class="num">05</span>
+              <span class="rule" aria-hidden="true"></span>
+              <span class="xp-label-text">Beyond work</span>
+            </p>
+          </div>
+          <div class="section-content">
+            <h2 class="section-title" id="am-beyond-title" data-reveal>Interests &amp; activities</h2>
+            <p class="section-note" data-reveal style="--reveal-delay: 0.06s">What I enjoy outside of the working day.</p>
+            <div class="am-panels">
+              <div class="am-panel" data-reveal style="--reveal-delay: 0.08s">
+                <h3 class="am-panel-title">Interests</h3>
+                <ul class="am-tags">
+                  <li class="am-tag">Organizing</li>
+                  <li class="am-tag">Reading</li>
+                  <li class="am-tag">Business</li>
+                  <li class="am-tag">Travelling</li>
+                </ul>
+              </div>
+              <div class="am-panel" data-reveal style="--reveal-delay: 0.14s">
+                <h3 class="am-panel-title">Extra curricular activities</h3>
+                <ul class="am-tags">
+                  <li class="am-tag">Photography</li>
+                  <li class="am-tag">Sports</li>
+                  <li class="am-tag">Volunteer Work &amp; Fundraising</li>
+                  <li class="am-tag">Art</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="xp-cta" aria-labelledby="am-cta-title">
+        <div class="wrap">
+          <div class="xp-cta-inner" data-reveal>
+            <p class="section-label xp-cta-label">
+              <span class="num">06</span>
+              <span class="rule" aria-hidden="true"></span>
+              Contact
+            </p>
+            <h2 class="xp-cta-title" id="am-cta-title">Let&rsquo;s work together.</h2>
+            <p class="xp-cta-text">
+              Have an idea worth building, or just want to say hello? Send a message and tell me what you have in mind.
+            </p>
+            <div class="xp-actions">
+              <a class="btn btn-primary" href="mailto:mustakim4ume@gmail.com">
+                Email me
+                <span class="btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="m3.6 6.6 8.4 6.2 8.4-6.2" />
+                  </svg>
+                </span>
+              </a>
+              <a class="btn btn-ghost" href="../#contact">
+                All contact details
+                <span class="btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <div class="footer-brand-copy">
+          <strong>MK4U</strong>
+          <span>Khondoker Mustakim</span>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="../#home">Home</a></li>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../#contact">Contact</a></li>
+          <li><a href="../expertise/">Expertise</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-meta">
+        <span class="footer-copy">&copy; 2026 MK4U</span>
+        <div class="footer-socials">
+          <a href="https://github.com/Mk4u-Me" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="footer-social">
+            <span class="social-svg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" />
+              </svg>
+            </span>
+          </a>
+          <a href="https://t.me/mk4u71" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram" class="footer-social">
+            <span class="social-svg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 13.3 3 12c-1-.3-1-1 .2-1.4L20.3 3.4c.8-.3 1.6.2 1.6.9z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./about-me.js"></script>
+</body>
+</html>
