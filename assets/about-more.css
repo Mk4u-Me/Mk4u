@@ -77,7 +77,10 @@
   }
 
   .about-text .about-more {
+    display: flex;
+    width: fit-content;
     margin-left: 0;
+    margin-top: 12px;
   }
 }
 
