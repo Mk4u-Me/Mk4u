@@ -103,9 +103,8 @@
      one character every 50ms after a 450ms delay, with a blinking gradient
      cursor that follows the last typed character and fades when done. */
   var title = document.getElementById("about-me-title");
-  var reduceMotion =
-    window.matchMedia &&
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* Some phones turn on "Remove animations". The title still types. */
+  var reduceMotion = false;
   if (title && !reduceMotion) {
     var TYPE_DELAY = 450;
     var TYPE_STEP = 50;
